@@ -14,10 +14,11 @@ def create_chatbot_llm():
         raise ValueError("GROQ_API_KEY not found in .env file. Please add it.")
     
     # Initialize the LLM (Language Model) with Groq
-    # Groq offers free access to LLaMA, Mixtral, and Gemma models
+    # Groq offers free access to latest models like Llama, Mixtral, and Gemma
+    # List of available models: https://console.groq.com/docs/models
     llm = ChatGroq(
         api_key=api_key,
-        model="mixtral-8x7b-32768",  # Free model from Groq
+        model="llama-3.3-70b-versatile",  # Latest Llama model from Groq (2024)
         temperature=0.7,  # Controls randomness (0 = deterministic, 1 = very random)
         max_tokens=1024,
         groq_api_key=api_key
