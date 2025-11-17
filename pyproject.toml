@@ -12,7 +12,9 @@ keywords = ["chatbot", "langchain", "openai", "genai", "conversational-ai"]
 
 dependencies = [
     "langchain>=1.0.0",
+    "langchain-groq>=1.0.1",
     "langchain-openai>=1.0.3",
+    "numpy>=2.2.6",
     "openai>=1.0.0",
     "python-dotenv>=1.0.0",
     "requests>=2.31.0",
